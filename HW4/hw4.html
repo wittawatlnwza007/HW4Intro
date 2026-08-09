@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>สมัครนักศึกษาใหม่</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+            color: #333;
+        }
+        
+        article {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #17365d;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #17365d;
+            border-left: 5px solid #2f75b5;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+
+        label {
+            display: inline-block;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="url"],
+        input[type="date"],
+        input[type="number"],
+        input[type="search"],
+        input[type="file"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #2f75b5;
+            box-shadow: 0 0 5px rgba(47,117,181,0.3);
+        }
+
+        input[type="radio"] {
+            margin-right: 5px;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            margin: 10px 0 20px 0;
+        }
+
+        .button-area {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button,
+        input[type="submit"],
+        input[type="reset"] {
+            border: none;
+            padding: 12px 25px;
+            margin: 5px;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .success {
+            background-color: #28a745;
+            color: white;
+        }
+
+        .warning {
+            background-color: #ffc107;
+            color: black;
+        }
+
+        .danger {
+            background-color: #dc3545;
+            color: white;
+        }
+
+        button:hover,
+        input[type="submit"]:hover,
+        input[type="reset"]:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media screen and (max-width: 600px) {
+
+            nav ul li {
+                display: block;
+            }
+
+            article {
+                margin: 15px;
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+    <section>
+
+        <article>
+
+            <h1>แบบฟอร์มสมัครนักศึกษาใหม่</h1>
+
+
+            <form action="#">
+                <h2>ข้อมูลส่วนตัว</h2>
+
+                <label>ชื่อ - นามสกุล :</label>
+                <input type="text"name="fullname"placeholder="กรอกชื่อ - นามสกุล"required>
+
+                <label>ชื่อเล่น :</label>
+                <input type="text"name="nickname"placeholder="กรอกชื่อเล่น">
+
+                <label>รหัสบัตรประชาชน :</label>
+                <input type="text"name="idcard"maxlength="13"pattern="[0-9]{13}"placeholder="กรอกเลขบัตรประชาชน 13 หลัก"required>
+
+                <label>วันเกิด :</label>
+                <input type="date" name="birthday"required>
+
+                <label>เพศ :</label>
+                <br>
+
+                <input type="radio"name="gender"value="ชาย">
+                <label>ชาย</label>
+
+                <input type="radio"name="gender"value="หญิง">
+                <label>หญิง</label>
+
+                <input type="radio"name="gender"value="อื่นๆ">
+                <label>อื่นๆ</label>
+
+                <h2>ข้อมูลร่างกาย</h2>
+
+                <label>น้ำหนัก (กก.) :</label>
+                <input type="number"name="weight"min="20"max="200"placeholder="20 - 200">
+
+                <label>ส่วนสูง (ซม.) :</label>
+                <input type="number"name="height"min="100"max="250"placeholder="100 - 250">
+
+                <label>รูปภาพนักศึกษา :</label>
+                <input type="file"name="studentphoto"accept="image/*">
+
+                <h2>ข้อมูลติดต่อ</h2>
+
+                <label>เบอร์โทรศัพท์ :</label>
+                <input type="tel"name="phone"maxlength="10"pattern="[0-9]{10}"placeholder="กรอกเบอร์โทรศัพท์">
+
+                <label>Email :</label>
+                <input type="email"name="email"placeholder="example@gmail.com">
+
+                <label>Facebook :</label>
+                <input type="url"name="facebook"placeholder="https://facebook.com/">
+
+                <label>ที่อยู่ :</label>
+                <textarea name="address"rows="4"placeholder="กรอกที่อยู่ปัจจุบัน"></textarea>
+
+                <h2>ข้อมูลการศึกษา</h2>
+
+                <label>วุฒิการศึกษา :</label>
+                <br>
+
+                <input type="radio"name="graduated"value="ม.6">
+                <label>ม.6</label>
+                <br>
+
+                <input type="radio"name="graduated"value="ปวช.">
+                <label>ปวช.</label>
+                <br>
+
+                <input type="radio"name="graduated"value="ปวส.">
+                <label>ปวส.</label>
+                <br>
+
+                <input type="radio"name="graduated"value="อนุปริญญา">
+                <label>อนุปริญญา</label>
+                <br>
+
+                <label>โรงเรียน / วิทยาลัยเดิม :</label>
+                <input type="text"name="school"placeholder="กรอกชื่อสถานศึกษาเดิม">
+
+                <h2>สาขาวิชาที่ต้องการสมัคร</h2>
+
+                <label>เลือกสาขาวิชา :</label>
+                <br>
+
+                <input type="radio"name="major1"value="IT">
+                <label>IT</label>
+                <br>
+
+                <input type="radio"name="major2"value="ITI">
+                <label>ITI</label>
+                <br>
+
+                <input type="radio"name="major3"value="ITT">
+                <label>ITT</label>
+                <br>
+
+                <input type="radio"name="major4"value="INE">
+                <label>INE</label>
+                <br>
+
+                <input type="radio"name="major5"value="INET">
+                <label>INET</label>
+                <br>
+
+                <h2>ข้อมูลเพิ่มเติม</h2>
+                <label>ปีที่ต้องการเข้าศึกษา(2569 - 2590) :</label>
+                <input type="range"name="year"min="2569"max="2590">
+
+                <div class="button-area">
+
+                    <input type="submit"value="Submit"class="success">
+
+                    <input type="reset"value="Reset"class="danger">
+
+                </div>
+
+
+            </form>
+
+        </article>
+
+    </section>
+
+    <footer>
+        สมัครนักศึกษาใหม่ | Student Admission
+    </footer>
+
+
+</body>
+</html>
